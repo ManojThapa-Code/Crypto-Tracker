@@ -14,3 +14,6 @@
 - Mulitple Currency
 - Price alert
 - Better UX / UI
+
+# live demo
+https://manojthapa-code.github.io/Crypto-Tracker/
